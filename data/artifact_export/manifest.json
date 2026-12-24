@@ -1,13 +1,1146 @@
 {
  "events": [
   {
+   "slug": "world-rapid-2026",
+   "name": "FIDE World Rapid Championships",
+   "shortName": "World Rapid 2026",
+   "location": "Istanbul, T\u00fcrkiye",
+   "year": 2026,
+   "format": "individual_swiss",
+   "phase": "pre",
+   "rules": {
+    "format": "individual_swiss",
+    "rounds": 13,
+    "timeControl": "rapid",
+    "pointsWin": 1.0,
+    "pointsDraw": 0.5,
+    "pointsLoss": 0.0,
+    "byePoints": 1.0,
+    "tiebreakSystem": "fide_wrbc_2026",
+    "tiebreaks": [
+     {
+      "short": "BH-C1",
+      "name": "Buchholz Cut 1",
+      "description": "Sum of opponents' scores, lowest dropped (unplayed rounds per FIDE C.07 Art. 16)",
+      "halves": true
+     },
+     {
+      "short": "BH",
+      "name": "Buchholz",
+      "description": "Sum of opponents' scores",
+      "halves": true
+     },
+     {
+      "short": "AROC1",
+      "name": "Average rapid rating of opponents cut 1",
+      "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+      "halves": false
+     }
+    ],
+    "titleDecider": "playoff_all_tied",
+    "playoff": {
+     "games": 2,
+     "timeControl": "blitz",
+     "suddenDeath": true
+    },
+    "knockoutQualifiers": 0,
+    "knockout": null,
+    "prizeSplit": "equal_by_score",
+    "currency": "EUR",
+    "medals": [
+     1,
+     2,
+     3
+    ],
+    "regulations": "Regulations for the FIDE World Rapid & Blitz Championships 2026, Art. 4.2, 4.4",
+    "prizeRanges": [
+     [
+      1,
+      1,
+      70000
+     ],
+     [
+      2,
+      2,
+      50000
+     ],
+     [
+      3,
+      3,
+      36000
+     ],
+     [
+      4,
+      4,
+      28000
+     ],
+     [
+      5,
+      5,
+      23000
+     ],
+     [
+      6,
+      6,
+      19000
+     ],
+     [
+      7,
+      7,
+      16000
+     ],
+     [
+      8,
+      8,
+      13000
+     ],
+     [
+      9,
+      9,
+      11000
+     ],
+     [
+      10,
+      10,
+      10000
+     ],
+     [
+      11,
+      17,
+      5000
+     ],
+     [
+      18,
+      25,
+      3000
+     ],
+     [
+      26,
+      35,
+      1500
+     ]
+    ],
+    "prizes": [
+     70000.0,
+     50000.0,
+     36000.0,
+     28000.0,
+     23000.0,
+     19000.0,
+     16000.0,
+     13000.0,
+     11000.0,
+     10000.0,
+     5000.0,
+     5000.0,
+     5000.0,
+     5000.0,
+     5000.0,
+     5000.0,
+     5000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0
+    ]
+   },
+   "model": {
+    "nuC0": -4.985909,
+    "nuC1": 0.815678,
+    "whiteAdv": 48.10097
+   },
+   "roundStartsUtc": {
+    "1": "2026-12-26T11:00:00Z",
+    "2": "2026-12-26T12:20:00Z",
+    "3": "2026-12-26T13:40:00Z",
+    "4": "2026-12-26T15:00:00Z",
+    "5": "2026-12-26T16:20:00Z",
+    "6": "2026-12-27T11:00:00Z",
+    "7": "2026-12-27T12:20:00Z",
+    "8": "2026-12-27T13:40:00Z",
+    "9": "2026-12-27T15:00:00Z",
+    "10": "2026-12-28T11:00:00Z",
+    "11": "2026-12-28T12:20:00Z",
+    "12": "2026-12-28T13:40:00Z",
+    "13": "2026-12-28T15:00:00Z"
+   },
+   "sections": [
+    {
+     "key": "open",
+     "label": "Open",
+     "tournamentId": "wrc-2026-open",
+     "dataFile": "data/wrc-2026-open.json",
+     "source": "chessresults",
+     "rules": {
+      "format": "individual_swiss",
+      "rounds": 13,
+      "timeControl": "rapid",
+      "pointsWin": 1.0,
+      "pointsDraw": 0.5,
+      "pointsLoss": 0.0,
+      "byePoints": 1.0,
+      "tiebreakSystem": "fide_wrbc_2026",
+      "tiebreaks": [
+       {
+        "short": "BH-C1",
+        "name": "Buchholz Cut 1",
+        "description": "Sum of opponents' scores, lowest dropped (unplayed rounds per FIDE C.07 Art. 16)",
+        "halves": true
+       },
+       {
+        "short": "BH",
+        "name": "Buchholz",
+        "description": "Sum of opponents' scores",
+        "halves": true
+       },
+       {
+        "short": "AROC1",
+        "name": "Average rapid rating of opponents cut 1",
+        "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+        "halves": false
+       }
+      ],
+      "titleDecider": "playoff_all_tied",
+      "playoff": {
+       "games": 2,
+       "timeControl": "blitz",
+       "suddenDeath": true
+      },
+      "knockoutQualifiers": 0,
+      "knockout": null,
+      "prizeSplit": "equal_by_score",
+      "currency": "EUR",
+      "medals": [
+       1,
+       2,
+       3
+      ],
+      "regulations": "Regulations for the FIDE World Rapid & Blitz Championships 2026, Art. 4.2, 4.4",
+      "prizeRanges": [
+       [
+        1,
+        1,
+        70000
+       ],
+       [
+        2,
+        2,
+        50000
+       ],
+       [
+        3,
+        3,
+        36000
+       ],
+       [
+        4,
+        4,
+        28000
+       ],
+       [
+        5,
+        5,
+        23000
+       ],
+       [
+        6,
+        6,
+        19000
+       ],
+       [
+        7,
+        7,
+        16000
+       ],
+       [
+        8,
+        8,
+        13000
+       ],
+       [
+        9,
+        9,
+        11000
+       ],
+       [
+        10,
+        10,
+        10000
+       ],
+       [
+        11,
+        17,
+        5000
+       ],
+       [
+        18,
+        25,
+        3000
+       ],
+       [
+        26,
+        35,
+        1500
+       ]
+      ],
+      "prizes": [
+       70000.0,
+       50000.0,
+       36000.0,
+       28000.0,
+       23000.0,
+       19000.0,
+       16000.0,
+       13000.0,
+       11000.0,
+       10000.0,
+       5000.0,
+       5000.0,
+       5000.0,
+       5000.0,
+       5000.0,
+       5000.0,
+       5000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0
+      ]
+     },
+     "roundStartsUtc": {
+      "1": "2026-12-26T11:00:00Z",
+      "2": "2026-12-26T12:20:00Z",
+      "3": "2026-12-26T13:40:00Z",
+      "4": "2026-12-26T15:00:00Z",
+      "5": "2026-12-26T16:20:00Z",
+      "6": "2026-12-27T11:00:00Z",
+      "7": "2026-12-27T12:20:00Z",
+      "8": "2026-12-27T13:40:00Z",
+      "9": "2026-12-27T15:00:00Z",
+      "10": "2026-12-28T11:00:00Z",
+      "11": "2026-12-28T12:20:00Z",
+      "12": "2026-12-28T13:40:00Z",
+      "13": "2026-12-28T15:00:00Z"
+     },
+     "numTeams": 231,
+     "numRounds": 13,
+     "asOfRound": 0,
+     "liveRound": 0,
+     "generatedAt": "2026-12-24T11:18:42.032068"
+    },
+    {
+     "key": "women",
+     "label": "Women",
+     "tournamentId": "wrc-2026-women",
+     "dataFile": "data/wrc-2026-women.json",
+     "source": "chessresults",
+     "rules": {
+      "format": "individual_swiss",
+      "rounds": 11,
+      "timeControl": "rapid",
+      "pointsWin": 1.0,
+      "pointsDraw": 0.5,
+      "pointsLoss": 0.0,
+      "byePoints": 1.0,
+      "tiebreakSystem": "fide_wrbc_2026",
+      "tiebreaks": [
+       {
+        "short": "BH-C1",
+        "name": "Buchholz Cut 1",
+        "description": "Sum of opponents' scores, lowest dropped (unplayed rounds per FIDE C.07 Art. 16)",
+        "halves": true
+       },
+       {
+        "short": "BH",
+        "name": "Buchholz",
+        "description": "Sum of opponents' scores",
+        "halves": true
+       },
+       {
+        "short": "AROC1",
+        "name": "Average rapid rating of opponents cut 1",
+        "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+        "halves": false
+       }
+      ],
+      "titleDecider": "playoff_top_two",
+      "playoff": {
+       "games": 2,
+       "timeControl": "blitz",
+       "suddenDeath": true
+      },
+      "knockoutQualifiers": 0,
+      "knockout": null,
+      "prizeSplit": "equal_by_score",
+      "currency": "EUR",
+      "medals": [
+       1,
+       2,
+       3
+      ],
+      "regulations": "Regulations for the FIDE Women's World Rapid & Blitz Championships 2026, Art. 4.2, 4.4",
+      "prizeRanges": [
+       [
+        1,
+        1,
+        40000
+       ],
+       [
+        2,
+        2,
+        27000
+       ],
+       [
+        3,
+        3,
+        19000
+       ],
+       [
+        4,
+        4,
+        14000
+       ],
+       [
+        5,
+        5,
+        11000
+       ],
+       [
+        6,
+        6,
+        8000
+       ],
+       [
+        7,
+        7,
+        6000
+       ],
+       [
+        8,
+        8,
+        5000
+       ],
+       [
+        9,
+        10,
+        4000
+       ],
+       [
+        11,
+        15,
+        3000
+       ],
+       [
+        16,
+        20,
+        2000
+       ],
+       [
+        21,
+        25,
+        1400
+       ],
+       [
+        26,
+        30,
+        1000
+       ]
+      ],
+      "prizes": [
+       40000.0,
+       27000.0,
+       19000.0,
+       14000.0,
+       11000.0,
+       8000.0,
+       6000.0,
+       5000.0,
+       4000.0,
+       4000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       2000.0,
+       2000.0,
+       2000.0,
+       2000.0,
+       2000.0,
+       1400.0,
+       1400.0,
+       1400.0,
+       1400.0,
+       1400.0,
+       1000.0,
+       1000.0,
+       1000.0,
+       1000.0,
+       1000.0
+      ]
+     },
+     "roundStartsUtc": {
+      "1": "2026-12-26T11:00:00Z",
+      "2": "2026-12-26T12:20:00Z",
+      "3": "2026-12-26T13:40:00Z",
+      "4": "2026-12-26T15:00:00Z",
+      "5": "2026-12-27T11:00:00Z",
+      "6": "2026-12-27T12:20:00Z",
+      "7": "2026-12-27T13:40:00Z",
+      "8": "2026-12-27T15:00:00Z",
+      "9": "2026-12-28T11:00:00Z",
+      "10": "2026-12-28T12:20:00Z",
+      "11": "2026-12-28T13:40:00Z"
+     },
+     "numTeams": 154,
+     "numRounds": 11,
+     "asOfRound": 0,
+     "liveRound": 0,
+     "generatedAt": "2026-12-24T11:19:36.379648"
+    }
+   ],
+   "theme": {
+    "ground": "#0B1A1E",
+    "surface": "#11262B",
+    "surface2": "#173238",
+    "line": "rgba(220,235,238,.15)",
+    "text": "#F1F6F7",
+    "muted": "#94ABB0",
+    "accent": "#E3A72F",
+    "accentStrong": "#FFC85C",
+    "accentSoft": "rgba(227,167,47,.18)",
+    "onAccent": "#1A1205"
+   },
+   "links": [
+    {
+     "label": "Official site",
+     "url": "https://worldrapidandblitz.fide.com"
+    },
+    {
+     "label": "Regulations (Open)",
+     "url": "https://handbook.fide.com/files/handbook/wrbc_regulations_2026_open.pdf"
+    },
+    {
+     "label": "Regulations (Women)",
+     "url": "https://handbook.fide.com/files/handbook/wrbc_regulations_2026_women.pdf"
+    },
+    {
+     "label": "chess-results (Open)",
+     "url": "https://chess-results.com/tnr1562607.aspx?lan=1"
+    },
+    {
+     "label": "chess-results (Women)",
+     "url": "https://chess-results.com/tnr1562611.aspx?lan=1"
+    }
+   ]
+  },
+  {
+   "slug": "world-blitz-2026",
+   "name": "FIDE World Blitz Championships",
+   "shortName": "World Blitz 2026",
+   "location": "Istanbul, T\u00fcrkiye",
+   "year": 2026,
+   "format": "individual_swiss",
+   "phase": "dormant",
+   "rules": {
+    "format": "individual_swiss",
+    "rounds": 19,
+    "timeControl": "blitz",
+    "pointsWin": 1.0,
+    "pointsDraw": 0.5,
+    "pointsLoss": 0.0,
+    "byePoints": 1.0,
+    "tiebreakSystem": "fide_wrbc_2026",
+    "tiebreaks": [
+     {
+      "short": "BH-C1",
+      "name": "Buchholz Cut 1",
+      "description": "Sum of opponents' scores, lowest dropped (unplayed rounds per FIDE C.07 Art. 16)",
+      "halves": true
+     },
+     {
+      "short": "BH",
+      "name": "Buchholz",
+      "description": "Sum of opponents' scores",
+      "halves": true
+     },
+     {
+      "short": "AROC1",
+      "name": "Average blitz rating of opponents cut 1",
+      "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+      "halves": false
+     }
+    ],
+    "titleDecider": "knockout_stage",
+    "playoff": null,
+    "knockoutQualifiers": 4,
+    "knockout": {
+     "games": 4,
+     "timeControl": "blitz",
+     "suddenDeath": true
+    },
+    "prizeSplit": "equal_by_score_non_qualifiers",
+    "currency": "EUR",
+    "medals": [
+     1,
+     2,
+     3,
+     3
+    ],
+    "regulations": "Regulations for the FIDE World Rapid & Blitz Championships 2026, Art. 4.3, 4.4",
+    "prizeRanges": [
+     [
+      1,
+      1,
+      70000
+     ],
+     [
+      2,
+      2,
+      50000
+     ],
+     [
+      3,
+      3,
+      28000
+     ],
+     [
+      4,
+      4,
+      28000
+     ],
+     [
+      5,
+      5,
+      24000
+     ],
+     [
+      6,
+      6,
+      21000
+     ],
+     [
+      7,
+      7,
+      18000
+     ],
+     [
+      8,
+      8,
+      15000
+     ],
+     [
+      9,
+      9,
+      12000
+     ],
+     [
+      10,
+      10,
+      10000
+     ],
+     [
+      11,
+      17,
+      5000
+     ],
+     [
+      18,
+      25,
+      3000
+     ],
+     [
+      26,
+      35,
+      1500
+     ]
+    ],
+    "prizes": [
+     70000.0,
+     50000.0,
+     28000.0,
+     28000.0,
+     24000.0,
+     21000.0,
+     18000.0,
+     15000.0,
+     12000.0,
+     10000.0,
+     5000.0,
+     5000.0,
+     5000.0,
+     5000.0,
+     5000.0,
+     5000.0,
+     5000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     3000.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0
+    ]
+   },
+   "model": {
+    "nuC0": -5.454429,
+    "nuC1": 0.784951,
+    "whiteAdv": 30.533951
+   },
+   "roundStartsUtc": {
+    "1": "2026-12-29T11:00:00Z",
+    "2": "2026-12-29T11:30:00Z",
+    "3": "2026-12-29T12:00:00Z",
+    "4": "2026-12-29T12:30:00Z",
+    "5": "2026-12-29T13:00:00Z",
+    "6": "2026-12-29T13:30:00Z",
+    "7": "2026-12-29T14:00:00Z",
+    "8": "2026-12-29T14:30:00Z",
+    "9": "2026-12-29T15:00:00Z",
+    "10": "2026-12-29T15:30:00Z",
+    "11": "2026-12-29T16:00:00Z",
+    "12": "2026-12-29T16:30:00Z",
+    "13": "2026-12-29T17:00:00Z",
+    "14": "2026-12-30T11:00:00Z",
+    "15": "2026-12-30T11:30:00Z",
+    "16": "2026-12-30T12:00:00Z",
+    "17": "2026-12-30T12:30:00Z",
+    "18": "2026-12-30T13:00:00Z",
+    "19": "2026-12-30T13:30:00Z"
+   },
+   "sections": [
+    {
+     "key": "open",
+     "label": "Open",
+     "tournamentId": "wbc-2026-open",
+     "dataFile": null,
+     "source": "chessresults",
+     "rules": {
+      "format": "individual_swiss",
+      "rounds": 19,
+      "timeControl": "blitz",
+      "pointsWin": 1.0,
+      "pointsDraw": 0.5,
+      "pointsLoss": 0.0,
+      "byePoints": 1.0,
+      "tiebreakSystem": "fide_wrbc_2026",
+      "tiebreaks": [
+       {
+        "short": "BH-C1",
+        "name": "Buchholz Cut 1",
+        "description": "Sum of opponents' scores, lowest dropped (unplayed rounds per FIDE C.07 Art. 16)",
+        "halves": true
+       },
+       {
+        "short": "BH",
+        "name": "Buchholz",
+        "description": "Sum of opponents' scores",
+        "halves": true
+       },
+       {
+        "short": "AROC1",
+        "name": "Average blitz rating of opponents cut 1",
+        "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+        "halves": false
+       }
+      ],
+      "titleDecider": "knockout_stage",
+      "playoff": null,
+      "knockoutQualifiers": 4,
+      "knockout": {
+       "games": 4,
+       "timeControl": "blitz",
+       "suddenDeath": true
+      },
+      "prizeSplit": "equal_by_score_non_qualifiers",
+      "currency": "EUR",
+      "medals": [
+       1,
+       2,
+       3,
+       3
+      ],
+      "regulations": "Regulations for the FIDE World Rapid & Blitz Championships 2026, Art. 4.3, 4.4",
+      "prizeRanges": [
+       [
+        1,
+        1,
+        70000
+       ],
+       [
+        2,
+        2,
+        50000
+       ],
+       [
+        3,
+        3,
+        28000
+       ],
+       [
+        4,
+        4,
+        28000
+       ],
+       [
+        5,
+        5,
+        24000
+       ],
+       [
+        6,
+        6,
+        21000
+       ],
+       [
+        7,
+        7,
+        18000
+       ],
+       [
+        8,
+        8,
+        15000
+       ],
+       [
+        9,
+        9,
+        12000
+       ],
+       [
+        10,
+        10,
+        10000
+       ],
+       [
+        11,
+        17,
+        5000
+       ],
+       [
+        18,
+        25,
+        3000
+       ],
+       [
+        26,
+        35,
+        1500
+       ]
+      ],
+      "prizes": [
+       70000.0,
+       50000.0,
+       28000.0,
+       28000.0,
+       24000.0,
+       21000.0,
+       18000.0,
+       15000.0,
+       12000.0,
+       10000.0,
+       5000.0,
+       5000.0,
+       5000.0,
+       5000.0,
+       5000.0,
+       5000.0,
+       5000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0,
+       1500.0
+      ]
+     },
+     "roundStartsUtc": {
+      "1": "2026-12-29T11:00:00Z",
+      "2": "2026-12-29T11:30:00Z",
+      "3": "2026-12-29T12:00:00Z",
+      "4": "2026-12-29T12:30:00Z",
+      "5": "2026-12-29T13:00:00Z",
+      "6": "2026-12-29T13:30:00Z",
+      "7": "2026-12-29T14:00:00Z",
+      "8": "2026-12-29T14:30:00Z",
+      "9": "2026-12-29T15:00:00Z",
+      "10": "2026-12-29T15:30:00Z",
+      "11": "2026-12-29T16:00:00Z",
+      "12": "2026-12-29T16:30:00Z",
+      "13": "2026-12-29T17:00:00Z",
+      "14": "2026-12-30T11:00:00Z",
+      "15": "2026-12-30T11:30:00Z",
+      "16": "2026-12-30T12:00:00Z",
+      "17": "2026-12-30T12:30:00Z",
+      "18": "2026-12-30T13:00:00Z",
+      "19": "2026-12-30T13:30:00Z"
+     }
+    },
+    {
+     "key": "women",
+     "label": "Women",
+     "tournamentId": "wbc-2026-women",
+     "dataFile": null,
+     "source": "chessresults",
+     "rules": {
+      "format": "individual_swiss",
+      "rounds": 15,
+      "timeControl": "blitz",
+      "pointsWin": 1.0,
+      "pointsDraw": 0.5,
+      "pointsLoss": 0.0,
+      "byePoints": 1.0,
+      "tiebreakSystem": "fide_wrbc_2026",
+      "tiebreaks": [
+       {
+        "short": "BH-C1",
+        "name": "Buchholz Cut 1",
+        "description": "Sum of opponents' scores, lowest dropped (unplayed rounds per FIDE C.07 Art. 16)",
+        "halves": true
+       },
+       {
+        "short": "BH",
+        "name": "Buchholz",
+        "description": "Sum of opponents' scores",
+        "halves": true
+       },
+       {
+        "short": "AROC1",
+        "name": "Average blitz rating of opponents cut 1",
+        "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+        "halves": false
+       }
+      ],
+      "titleDecider": "knockout_stage",
+      "playoff": null,
+      "knockoutQualifiers": 4,
+      "knockout": {
+       "games": 4,
+       "timeControl": "blitz",
+       "suddenDeath": true
+      },
+      "prizeSplit": "equal_by_score_non_qualifiers",
+      "currency": "EUR",
+      "medals": [
+       1,
+       2,
+       3,
+       3
+      ],
+      "regulations": "Regulations for the FIDE Women's World Rapid & Blitz Championships 2026, Art. 4.3, 4.4",
+      "prizeRanges": [
+       [
+        1,
+        1,
+        40000
+       ],
+       [
+        2,
+        2,
+        25000
+       ],
+       [
+        3,
+        3,
+        15000
+       ],
+       [
+        4,
+        4,
+        15000
+       ],
+       [
+        5,
+        5,
+        12000
+       ],
+       [
+        6,
+        6,
+        9500
+       ],
+       [
+        7,
+        7,
+        7500
+       ],
+       [
+        8,
+        8,
+        5500
+       ],
+       [
+        9,
+        10,
+        4250
+       ],
+       [
+        11,
+        15,
+        3000
+       ],
+       [
+        16,
+        20,
+        2000
+       ],
+       [
+        21,
+        25,
+        1400
+       ],
+       [
+        26,
+        30,
+        1000
+       ]
+      ],
+      "prizes": [
+       40000.0,
+       25000.0,
+       15000.0,
+       15000.0,
+       12000.0,
+       9500.0,
+       7500.0,
+       5500.0,
+       4250.0,
+       4250.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       3000.0,
+       2000.0,
+       2000.0,
+       2000.0,
+       2000.0,
+       2000.0,
+       1400.0,
+       1400.0,
+       1400.0,
+       1400.0,
+       1400.0,
+       1000.0,
+       1000.0,
+       1000.0,
+       1000.0,
+       1000.0
+      ]
+     },
+     "roundStartsUtc": {
+      "1": "2026-12-29T11:00:00Z",
+      "2": "2026-12-29T11:30:00Z",
+      "3": "2026-12-29T12:00:00Z",
+      "4": "2026-12-29T12:30:00Z",
+      "5": "2026-12-29T13:00:00Z",
+      "6": "2026-12-29T13:30:00Z",
+      "7": "2026-12-29T14:00:00Z",
+      "8": "2026-12-29T14:30:00Z",
+      "9": "2026-12-29T15:00:00Z",
+      "10": "2026-12-29T15:30:00Z",
+      "11": "2026-12-30T11:00:00Z",
+      "12": "2026-12-30T11:30:00Z",
+      "13": "2026-12-30T12:00:00Z",
+      "14": "2026-12-30T12:30:00Z",
+      "15": "2026-12-30T13:00:00Z"
+     }
+    }
+   ],
+   "theme": {
+    "ground": "#140F1F",
+    "surface": "#1D1630",
+    "surface2": "#261D3E",
+    "line": "rgba(232,226,245,.15)",
+    "text": "#F5F2FA",
+    "muted": "#A79DBD",
+    "accent": "#4FC3E8",
+    "accentStrong": "#86DBF5",
+    "accentSoft": "rgba(79,195,232,.18)",
+    "onAccent": "#06141A"
+   },
+   "links": [
+    {
+     "label": "Official site",
+     "url": "https://worldrapidandblitz.fide.com"
+    },
+    {
+     "label": "Regulations (Open)",
+     "url": "https://handbook.fide.com/files/handbook/wrbc_regulations_2026_open.pdf"
+    },
+    {
+     "label": "Regulations (Women)",
+     "url": "https://handbook.fide.com/files/handbook/wrbc_regulations_2026_women.pdf"
+    },
+    {
+     "label": "chess-results (Open)",
+     "url": "https://chess-results.com/tnr1562609.aspx?lan=1"
+    },
+    {
+     "label": "chess-results (Women)",
+     "url": "https://chess-results.com/tnr1562612.aspx?lan=1"
+    }
+   ]
+  },
+  {
    "slug": "us-championships-2026",
    "name": "U.S. Chess Championships",
    "shortName": "U.S. Championships 2026",
    "location": "Saint Louis, USA",
    "year": 2026,
    "format": "round_robin",
-   "phase": "running",
+   "phase": "over",
    "rules": {
     "format": "round_robin",
     "players": 12,
