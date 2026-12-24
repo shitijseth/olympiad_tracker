@@ -350,11 +350,11 @@
       "12": "2026-12-28T13:40:00Z",
       "13": "2026-12-28T15:00:00Z"
      },
-     "numTeams": 231,
+     "numTeams": 229,
      "numRounds": 13,
      "asOfRound": 0,
      "liveRound": 0,
-     "generatedAt": "2026-12-24T11:18:42.032068"
+     "generatedAt": "2026-12-24T16:44:15.034241"
     },
     {
      "key": "women",
@@ -752,7 +752,7 @@
      "key": "open",
      "label": "Open",
      "tournamentId": "wbc-2026-open",
-     "dataFile": null,
+     "dataFile": "data/wbc-2026-open.json",
      "source": "chessresults",
      "rules": {
       "format": "individual_swiss",
@@ -925,13 +925,18 @@
       "17": "2026-12-30T12:30:00Z",
       "18": "2026-12-30T13:00:00Z",
       "19": "2026-12-30T13:30:00Z"
-     }
+     },
+     "numTeams": 231,
+     "numRounds": 19,
+     "asOfRound": 0,
+     "liveRound": 0,
+     "generatedAt": "2026-12-24T11:42:54.793374"
     },
     {
      "key": "women",
      "label": "Women",
      "tournamentId": "wbc-2026-women",
-     "dataFile": null,
+     "dataFile": "data/wbc-2026-women.json",
      "source": "chessresults",
      "rules": {
       "format": "individual_swiss",
@@ -1095,7 +1100,12 @@
       "13": "2026-12-30T12:00:00Z",
       "14": "2026-12-30T12:30:00Z",
       "15": "2026-12-30T13:00:00Z"
-     }
+     },
+     "numTeams": 154,
+     "numRounds": 15,
+     "asOfRound": 0,
+     "liveRound": 0,
+     "generatedAt": "2026-12-24T11:43:40.890455"
     }
    ],
    "theme": {
