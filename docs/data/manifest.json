@@ -353,8 +353,8 @@
      "numTeams": 228,
      "numRounds": 13,
      "asOfRound": 3,
-     "liveRound": 3,
-     "generatedAt": "2026-12-26T15:17:36.248343"
+     "liveRound": 4,
+     "generatedAt": "2026-12-26T16:31:35.903556"
     },
     {
      "key": "women",
@@ -523,8 +523,8 @@
      "numTeams": 150,
      "numRounds": 11,
      "asOfRound": 3,
-     "liveRound": 3,
-     "generatedAt": "2026-12-26T15:29:23.056518"
+     "liveRound": 4,
+     "generatedAt": "2026-12-26T16:31:53.088751"
     }
    ],
    "theme": {
