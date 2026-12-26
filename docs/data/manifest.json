@@ -33,7 +33,7 @@
      {
       "short": "AROC1",
       "name": "Average rapid rating of opponents cut 1",
-      "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+      "description": "Average rating of opponents played over the board (forfeits and byes left out), lowest dropped -- as the official standings compute it",
       "halves": false
      }
     ],
@@ -210,7 +210,7 @@
        {
         "short": "AROC1",
         "name": "Average rapid rating of opponents cut 1",
-        "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+        "description": "Average rating of opponents played over the board (forfeits and byes left out), lowest dropped -- as the official standings compute it",
         "halves": false
        }
       ],
@@ -354,7 +354,7 @@
      "numRounds": 13,
      "asOfRound": 5,
      "liveRound": 5,
-     "generatedAt": "2026-12-26T18:34:17.410072"
+     "generatedAt": "2026-12-26T20:33:26.679180"
     },
     {
      "key": "women",
@@ -387,7 +387,7 @@
        {
         "short": "AROC1",
         "name": "Average rapid rating of opponents cut 1",
-        "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+        "description": "Average rating of opponents played over the board (forfeits and byes left out), lowest dropped -- as the official standings compute it",
         "halves": false
        }
       ],
@@ -524,7 +524,7 @@
      "numRounds": 11,
      "asOfRound": 4,
      "liveRound": 4,
-     "generatedAt": "2026-12-26T18:35:22.197344"
+     "generatedAt": "2026-12-26T20:33:38.787439"
     }
    ],
    "theme": {
@@ -595,7 +595,7 @@
      {
       "short": "AROC1",
       "name": "Average blitz rating of opponents cut 1",
-      "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+      "description": "Average rating of opponents played over the board (forfeits and byes left out), lowest dropped -- as the official standings compute it",
       "halves": false
      }
     ],
@@ -779,7 +779,7 @@
        {
         "short": "AROC1",
         "name": "Average blitz rating of opponents cut 1",
-        "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+        "description": "Average rating of opponents played over the board (forfeits and byes left out), lowest dropped -- as the official standings compute it",
         "halves": false
        }
       ],
@@ -963,7 +963,7 @@
        {
         "short": "AROC1",
         "name": "Average blitz rating of opponents cut 1",
-        "description": "Average rating of opponents played over the board, lowest dropped (forfeits and byes are dropped instead, if any)",
+        "description": "Average rating of opponents played over the board (forfeits and byes left out), lowest dropped -- as the official standings compute it",
         "halves": false
        }
       ],
