@@ -350,11 +350,11 @@
       "12": "2026-12-28T13:40:00Z",
       "13": "2026-12-28T15:00:00Z"
      },
-     "numTeams": 229,
+     "numTeams": 228,
      "numRounds": 13,
      "asOfRound": 0,
      "liveRound": 0,
-     "generatedAt": "2026-12-26T05:41:57.531896"
+     "generatedAt": "2026-12-26T07:40:46.625951"
     },
     {
      "key": "women",
@@ -520,11 +520,11 @@
       "10": "2026-12-28T12:20:00Z",
       "11": "2026-12-28T13:40:00Z"
      },
-     "numTeams": 151,
+     "numTeams": 150,
      "numRounds": 11,
      "asOfRound": 0,
      "liveRound": 0,
-     "generatedAt": "2026-12-25T23:37:59.818826"
+     "generatedAt": "2026-12-26T07:41:11.481933"
     }
    ],
    "theme": {
