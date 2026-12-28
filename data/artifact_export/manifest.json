@@ -352,9 +352,9 @@
      },
      "numTeams": 228,
      "numRounds": 13,
-     "asOfRound": 9,
-     "liveRound": 9,
-     "generatedAt": "2026-12-27T19:21:22.119550"
+     "asOfRound": 12,
+     "liveRound": 12,
+     "generatedAt": "2026-12-28T15:45:12.449701"
     },
     {
      "key": "women",
@@ -522,9 +522,9 @@
      },
      "numTeams": 150,
      "numRounds": 11,
-     "asOfRound": 8,
-     "liveRound": 8,
-     "generatedAt": "2026-12-27T19:21:32.367484"
+     "asOfRound": 11,
+     "liveRound": 11,
+     "generatedAt": "2026-12-28T15:45:17.239628"
     }
    ],
    "theme": {
@@ -569,7 +569,7 @@
    "location": "Istanbul, T\u00fcrkiye",
    "year": 2026,
    "format": "individual_swiss",
-   "phase": "dormant",
+   "phase": "pre",
    "rules": {
     "format": "individual_swiss",
     "rounds": 19,
@@ -926,11 +926,11 @@
       "18": "2026-12-30T13:00:00Z",
       "19": "2026-12-30T13:30:00Z"
      },
-     "numTeams": 231,
+     "numTeams": 233,
      "numRounds": 19,
      "asOfRound": 0,
      "liveRound": 0,
-     "generatedAt": "2026-12-24T11:42:54.793374"
+     "generatedAt": "2026-12-28T15:45:45.605001"
     },
     {
      "key": "women",
@@ -1101,11 +1101,11 @@
       "14": "2026-12-30T12:30:00Z",
       "15": "2026-12-30T13:00:00Z"
      },
-     "numTeams": 154,
+     "numTeams": 152,
      "numRounds": 15,
      "asOfRound": 0,
      "liveRound": 0,
-     "generatedAt": "2026-12-24T11:43:40.890455"
+     "generatedAt": "2026-12-28T15:46:00.836051"
     }
    ],
    "theme": {
