@@ -7,7 +7,7 @@
    "location": "Istanbul, T\u00fcrkiye",
    "year": 2026,
    "format": "individual_swiss",
-   "phase": "running",
+   "phase": "over",
    "rules": {
     "format": "individual_swiss",
     "rounds": 13,
@@ -569,7 +569,7 @@
    "location": "Istanbul, T\u00fcrkiye",
    "year": 2026,
    "format": "individual_swiss",
-   "phase": "pre",
+   "phase": "running",
    "rules": {
     "format": "individual_swiss",
     "rounds": 19,
@@ -928,9 +928,9 @@
      },
      "numTeams": 233,
      "numRounds": 19,
-     "asOfRound": 0,
-     "liveRound": 0,
-     "generatedAt": "2026-12-29T01:08:27.409771"
+     "asOfRound": 13,
+     "liveRound": 13,
+     "generatedAt": "2026-12-29T18:15:29.063616"
     },
     {
      "key": "women",
@@ -1103,9 +1103,9 @@
      },
      "numTeams": 152,
      "numRounds": 15,
-     "asOfRound": 0,
-     "liveRound": 0,
-     "generatedAt": "2026-12-29T07:18:31.699383"
+     "asOfRound": 10,
+     "liveRound": 10,
+     "generatedAt": "2026-12-29T18:15:44.778645"
     }
    ],
    "theme": {
